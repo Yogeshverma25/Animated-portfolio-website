@@ -66,3 +66,60 @@ Example:)
 ![Home](./interface1/home.png)
 ![Animation](./screenshots/interface2.png)
 ![Mobile View](./screenshots/interface3.png)
+
+
+## 📂 Project Structure
+
+
+Fully-animated-website/
+│── index.html
+│── style.css
+│── script.js
+│── .pngs
+
+---
+
+## 🎯 Purpose of Project
+
+This project was built to:
+- Practice frontend development skills  
+- Learn and implement animations in web design  
+- Create an engaging and interactive user interface  
+- Build real-world UI projects for portfolio  
+
+
+
+---
+
+## 🎯 Purpose of Project
+
+This project was built to:
+- Practice frontend development skills  
+- Learn and implement animations in web design  
+- Create an engaging and interactive user interface  
+- Build real-world UI projects for portfolio  
+
+---
+
+## 🚀 Future Improvements
+
+- Add backend functionality  
+- Improve accessibility (ARIA, SEO)  
+- Optimize performance and loading speed  
+- Convert into a personal portfolio or product landing page  
+
+---
+
+## 👨‍💻 Author
+
+**Yogesh Verma**  
+📞 Phone: 8450800131  
+🔗 GitHub: https://github.com/Yogeshverma25  
+🔗 LinkedIn: https://www.linkedin.com/in/yogesh-verma-341aa5302  
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
