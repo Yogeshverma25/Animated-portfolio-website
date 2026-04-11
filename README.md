@@ -5,7 +5,7 @@ Modern fully animated and responsive website built with HTML, CSS, and JavaScrip
 
 ## 🚀 Live Demo
 
-🔗 [View Live Website](https://yogeshverma25.github.io/Fully-animated-website/)
+🔗 [View Live Website](https://yogeshverma25.github.io/Animated-portfolio-website/)
 
 A modern, responsive, and fully animated website built using HTML, CSS, and JavaScript. This project showcases smooth UI animations, interactive design, and a visually engaging user experience.
 
