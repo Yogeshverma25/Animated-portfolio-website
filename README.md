@@ -35,14 +35,6 @@ A modern, responsive, and fully animated website built using HTML, CSS, and Java
 
 ---
 
-## 📸 Screenshots
-
-> Add your project screenshots here (important for recruiters)
-
-Example:)
-
----
-
 ## ✨ Features
 
 - 🎯 Fully responsive design (mobile, tablet, desktop)
@@ -63,9 +55,9 @@ Example:)
 
 ## 📸 Screenshots
 
-![Home](./interface1/home.png)
-![Animation](./screenshots/interface2.png)
-![Mobile View](./screenshots/interface3.png)
+![Home](interface1.png)
+![Animation](interface2.png)
+![Mobile View](interface3.png)
 
 
 ## 📂 Project Structure
